@@ -5,4 +5,11 @@ If you write source codes, Don't use Japanese in the source code of this reposit
 Because we would like to feed back the source code to the official community.
 
 # Our Contributions
-1. Eclipse with JBossTools
+## 1. Eclipse with JBossTools
+we did customized Eclipse settings.
+and then we can develop on Eclipse with JBoss Tools.
+
+we can start the Wildfly11 on Eclipse and debug source code.
+
+If you clone the repository, 
+you can develop immediately without troublesome work, especially Eclipse setting, fixing compilation error, classpath setting etc.
